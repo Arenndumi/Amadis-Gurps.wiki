@@ -1,9 +1,9 @@
 * Usar um Amadis por vez durante uma batalha com um Amadis selvagem 
-* Não atacar um Amadis rendido ou caido
+* Não atacar um Amadis rendido ou caído
 * Apenas interferir numa batalha se houver risco para os envolvidos ou terceiros
-* Seguir as regras do duelo padrão a menos que alguma regra seja alterada em mútuo acordo
+* Seguir as regras do [[duelo padrão]] a menos que alguma regra seja alterada em mútuo acordo
 * Não usar os Amadis para roubar
-* Não roubar outros treinadoresAmadis
+* Não roubar outros treinadores Amadis
 * Não apostar em duelos Amadis
 * O treinador receberá uma quantidade negativa de carma para cada infração de ética.
 * Infrações repetidas aumentam a quantidade de carma negativo recebido.
