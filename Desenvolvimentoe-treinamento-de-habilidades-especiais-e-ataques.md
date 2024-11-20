@@ -11,5 +11,5 @@ R: não. O mestre irá auxiliar na criação e apesar de ter sido inspirado em c
 P: quero esinar um ataque que vi em um jogo, é possível? 
 R: provavelmente sim, talvez seja necessário alguma adaptação e talvez o custo saia muito caro
 
-###Mecânica:
+### Mecânica:
 Cada ponto de personagem requer 5 horas de treinamento continuo e um teste da pericia do Treinador e IQ do amadis, a margem de sucesso de um pode ser adicionado como bônus para o outro
