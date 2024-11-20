@@ -1,1 +1,1 @@
-Welcome to the Amadis-Gurps wiki!
+Amadis é uma adaptação de
