@@ -5,4 +5,4 @@ Amadis é um cenário inspirado em jogos estilo _coleção de criaturas_/_captur
 * Liberdade para criar [[Habilidades especiais e ataques|Desenvolvimento e treinamento de habilidades especiais e ataques]]
 * [[Evolução|Metamorfose]] e [[fortalecimento|Fortalecimento e Indução de Metamorfose]] usando medicamentos próprios e treinamento
 * [["Copia|Vínculo]]" em vez de captura
-* Sistema de Carma para as ações dos treinadores
+* Sistema de [[Carma|Carma amadis]] para as ações dos treinadores
