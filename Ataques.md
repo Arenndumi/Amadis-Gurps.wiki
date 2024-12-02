@@ -1,5 +1,5 @@
 ### Água 
-**Canhão de água**
+**Canhão de água**\
 Jato com alcance de 5m e causa 1d6 de dano, _projeção dupla[¹](#1)_
 
 ### Ar
