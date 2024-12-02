@@ -15,7 +15,7 @@ Ataque corpo a corpo causando 1d6 de dano
 Míssil com alcance de 5m e explode no impacto causando 1d6 de dano 
 
 ### Dragão 
-**Fogo diacrônico**\
+**Fogo draconico**\
 Cone de 5m de diâmetro e 2m de comprimento, causa 1d6 de dano de queimadura, _[cíclico](#ciclico)_ 1
 
 ### Elétrico 
