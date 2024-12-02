@@ -1,0 +1,89 @@
+Água 
+Canhão de água
+Jato com alcance de 5m e causa 1d6 de dano, _projeção dupla[¹](#1)_
+
+Ar
+Concussão 
+Míssil com alcance de 5m e explode no impacto causando 1d6 de dano em uma área de 2m de raio, _Efeito Colateral²_ atordoamento 
+
+Comum
+Encontrão 
+Ataque corpo a corpo causando 1d6 de dano 
+
+Cósmico
+Meteoro 
+Míssil com alcance de 5m e explode no impacto causando 1d6 de dano 
+
+Dragão 
+Fogo diacrônico
+Cone de 5m de diâmetro e 2m de comprimento, causa 1d6 de dano de queimadura, _cíclico³_ 1
+
+Elétrico 
+Raio
+Raio com alcance de 5m causando 1d6 de dano de queimadura, _Efeito Colateral²_ paralisia
+
+Fantasma
+Mal hálito
+Cone de 3m diâmetro e 2m de comprimento quem for atendido recebe 1d6 de dano na fadiga
+
+Fogo
+Bola de fogo
+Míssil com alcance de 5m causando 1d6 de dano de queimadura, _cíclico³_ 1
+
+Gelo
+Esfera gelada 
+Míssil com alcance de 5m e explode do impacto causando 1d6 de queimadura em uma área de 2m de raio
+
+Luz
+Lazer 
+Raio com alcance de 5m causando 1d6 de dano de queimadura, _Acurado⁴_ 1
+
+Mental
+Bala psíquica
+Míssil com alcance 5m e causa 1d6 de dano penetrante 
+
+Metal
+Lamina voadora
+Projétil com alcance de 5m causando 1d6 de dano cortante com _Divisor de Armadura⁵_ 2
+
+Místico
+Míssil mágico
+Míssil com alcance de 5m role 1d6 e veja o resultado abaixo
+1 euforia: teste HT+RD em caso de falha sofre uma penalidade de -3 em DX, IQ, pericia e autocontrole por _10*margem de falha_
+2 1d6 corrosivo e reduz 1 ponto de DR
+3 1d6 de dano muito penetrante, _Divisor de Armadura⁵_ 3
+4 1d6 de dano de queimadura, _Efeito Colateral²_ paralisia 
+5 1d6 de dano de impacto, _projeção dupla¹_
+6 1d6 de dan9 de impacto, _Divisor de Armadura⁵_ 3,_projeção dupla¹_
+
+Noturno
+Dardo sombrio
+Míssil que atinge até 5m causa 1d6 de dano, _Divisor de Armadura⁵_ 2 
+
+Planta
+Sopro de pólen
+Cone de 3m diâmetro e 2m de comprimento, quem for atingido precisa passar em um teste de HT ou ficara tossindo por _10sec*margem de falha_ acarretando numa penalidade de -3 DX -1 IQ e impossibilidade de furtividade, respiratório⁶
+
+Rocha 
+Míssil de pedra
+Míssil com alcance de 5m causa 1d6 de dano
+
+Sonoro
+Impacto sonoro
+Jato com alcance de 5m causa 1d6 de dano, _Efeito Colateral²_ agonia 10 sec
+
+Terrestre
+Sopro de areia
+Cone com diâmetro de 5m e alcance de 2m causa 1d6 de dano, _Efeito Colateral²_ cegueira por _(20 - HT) * 10 sec, mínimo 10 sec_
+
+Tóxico 
+Sopro venenoso
+Cone com diâmetro de 3m e alcance de 2m causando 1d6 de dano tóxico, _cíclico³_ 1, resistível HT-4, respiratório⁶
+
+
+<a name="1"></a>1 Dobre o dano para efeito de projeção. A Projeção depende do dano básico rolado antes de subtrair DR. Para cada múltiplo completo do ST-2 do alvo rolado, mova o alvo um metro de distância do atacante
+2 Se qualquer parte do dano ultrapassar a RD, o alvo precisa obter um sucesso em um teste de HT com uma penalidade de -1 para cada 2 pontos de dano penetrante, ou sofrer um “efeito colateral"
+3 O repita o dano a cada segundo pelo numero de segundo indicado
+4 Aumenta o nível da pericia usada para atacar igual ao nível de Acurado
+5 O ataque do personagem é capaz de perfurar blindagens com mais eficiência, divida a RD do alvo pelo indicado
+6 O ataque precisa ser inalado para surtir qualquer efeito, mas ignora toda RD
