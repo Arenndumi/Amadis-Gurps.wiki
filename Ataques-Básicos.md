@@ -42,7 +42,7 @@ Raio com alcance de 5m causando 1d6 de dano de queimadura, _Acurado[⁴](#4)_ 1
 **Bala psíquica**\
 Míssil com alcance 5m e causa 1d6 de dano penetrante 
 
-Metal
+### Metal
 **Lamina voadora**\
 Projétil com alcance de 5m causando 1d6 de dano cortante com _Divisor de Armadura[⁵](#5)_ 2
 
