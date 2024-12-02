@@ -35,7 +35,7 @@ Míssil com alcance de 5m causando 1d6 de dano de queimadura, _cíclico[³](#3)_
 Míssil com alcance de 5m e explode do impacto causando 1d6 de queimadura em uma área de 2m de raio
 
 ### Lutador
-**chute**\
+**Patada**\
 Ataque corpo a corpo causando 1d6 de dano, _Divisor de Armadura[⁵](#5)_ 2
 
 ### Luz
