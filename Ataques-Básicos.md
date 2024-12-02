@@ -34,17 +34,21 @@ Míssil com alcance de 5m causando 1d6 de dano de queimadura, _cíclico[³](#3)_
 **Esfera gelada**\
 Míssil com alcance de 5m e explode do impacto causando 1d6 de queimadura em uma área de 2m de raio
 
+### Lutador
+**chute**\
+Ataque corpo a corpo causando 1d6 de dano, _Divisor de Armadura[⁵](#5)_ 2
+
 ### Luz
 **Lazer**\
 Raio com alcance de 5m causando 1d6 de dano de queimadura, _Acurado[⁴](#4)_ 1
 
 ### Mental
 **Bala psíquica**\
-Míssil com alcance 5m e causa 1d6 de dano penetrante 
+Míssil com alcance 5m e causa 1d6 de dano 
 
 ### Metal
 **Lamina voadora**\
-Projétil com alcance de 5m causando 1d6 de dano cortante com _Divisor de Armadura[⁵](#5)_ 2
+Projétil com alcance de 5m causando 1d6 de dano cortante, _Divisor de Armadura[⁵](#5)_ 2
 
 ### Místico
 **Míssil mágico**\
