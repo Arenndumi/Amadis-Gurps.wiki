@@ -40,7 +40,7 @@ Ataque corpo a corpo causando 1d6 de dano, _[Divisor de Armadura](#divisordearma
 
 ### Luz
 **Lazer**\
-Raio com alcance de 5m causando 1d6 de dano de queimadura, _Acurado[⁴](#4)_ 1
+Raio com alcance de 5m causando 1d6 de dano de queimadura, _[Acurado](#acurado)_ 1
 
 ### Mental
 **Bala psíquica**\
@@ -53,7 +53,7 @@ Projétil com alcance de 5m causando 1d6 de dano cortante, _[Divisor de Armadura
 ### Místico
 **Míssil mágico**\
 Míssil com alcance de 5m role 1d6 e veja o resultado abaixo
-1. euforia: teste HT+RD em caso de falha sofre uma penalidade de -3 em DX, IQ, pericia e autocontrole por _10*margem de falha_
+1. euforia: teste HT+RD em caso de falha sofre uma penalidade de -3 em DX, IQ, pericia e autocontrole por _10+margem de falha_
 2. 1d6 corrosivo e reduz 1 ponto de DR
 3. 1d6 de dano muito penetrante, _[Divisor de Armadura](#divisordearmadura)_ 3
 4. 1d6 de dano de queimadura, _[Efeito Colateral](#efeitocolateral)_ paralisia 
