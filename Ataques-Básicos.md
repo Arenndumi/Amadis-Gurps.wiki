@@ -85,6 +85,10 @@ Cone com diâmetro de 5m e alcance de 2m causa 1d6 de dano, _[Efeito Colateral](
 Cone com diâmetro de 3m e alcance de 2m causando 1d6 de dano tóxico, _[cíclico](#ciclico)_ 1, resistível HT-4, [respiratório](#respiratorio)
 
 
+
+***
+
+
 <a name="projeçãodupla"></a>**Projeção Dupla:** Dobre o dano para efeito de projeção. A Projeção depende do dano básico rolado antes de subtrair DR. Para cada múltiplo completo do ST-2 do alvo rolado, mova o alvo um metro de distância do atacante
 
 <a name="efeitocolateral"></a>**Efeito Colateral:** Se qualquer parte do dano ultrapassar a RD, o alvo precisa obter um sucesso em um teste de HT com uma penalidade de -1 para cada 2 pontos de dano penetrante, ou sofrer um “efeito colateral"
