@@ -3,7 +3,7 @@
 Capacidade vaga de encontrar água que esta além dos sentidos normais\
 **Aquacinese 4**\
 Capacidade de puxar e empurrar até 1,6Kg de água\
-
+/
 
 ### Ar
 **Voo lento**\
