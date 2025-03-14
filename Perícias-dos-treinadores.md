@@ -16,15 +16,15 @@ Espécie{biologia-1, veterinário-1}: rolagem\
 Tipo: rolagem-1\
 Nome:  rolagem-3\
 
-**Cuidados Amadis(inteligência)** 
-**alquimia(inteligência)** 
-**refinar recursos(percepção)** 
-**encontrar recursos(percepção)** 
-**Projetar medalhão(inteligência)[difícil]{inteligência-5}** 
-**construir medalhão(destreza)[média]{destreza-5}**
+**Cuidados Amadis(inteligência)**\
+**alquimia(inteligência)**\
+**refinar recursos(percepção)**\
+**encontrar recursos(percepção)**\
+**Projetar medalhão(inteligência)[difícil]{inteligência-5}**\
+**construir medalhão(destreza)[média]{destreza-5}**\
 
-**Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**
-Capacidade para criar os alimentos especiais dos Amadis 
+**Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**\
+Capacidade para criar os alimentos especiais dos Amadis\
 
-**Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**
-**Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
+**Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**\
+**Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**\
