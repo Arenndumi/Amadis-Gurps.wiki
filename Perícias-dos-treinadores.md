@@ -8,7 +8,7 @@ Pântano: rolagem -4 a cada 5 minutos\
 Urbano: rolagem -6 a cada minuto\
 
 **Conhecimento Amadis(inteligência) [média] {inteligência-5)**\
-
+conhecimento relacionado aos Amadis, também permite identificar características de um Amadis
 Manuseio: rolagem+1\
 Observação: rolagem-1\
 Audição: rolagem-3\
@@ -27,4 +27,7 @@ Nome:  rolagem-3
 Capacidade para criar os alimentos especiais dos Amadis
 
 **Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**\
+Capacidade para criar ataques e habilidades especiais que podem ser ensinadas aos Amadis
+
 **Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
+Capacidade de ensinar novos ataques ou habilidades, também pode melhorar já existentes
