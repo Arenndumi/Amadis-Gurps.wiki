@@ -1,9 +1,30 @@
-* Detectar Amadis: habilidade de localizar Amadis que devido sua natureza extra-dimensional pode ser difícil perceber um Amadis mesmo ele estado muito próximo
-* Identificar Amadis: habilidade de reconhecer o tipo, a espécie ou identificar um Amadis
-* Cuidados Amadis
-* alquimia
-* refinar recursos
-* encontrar recursos
-* construir medalhão
-* Cozinheiro
-* Treinador de ataques
+
+ Pericia(habilidade base) [dificuldade] {padrão} 
+    **Detectar Amadis(percepção)[média] {percepção-5, rastreamento-1, naturalista-5}**
+    Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:
+    Floresta, Selva ou Planícies: rolagem a cada 30 minutos
+    Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos
+    Pântano: rolagem -4 a cada 5 minutos 
+    Urbano: rolagem -6 a cada minuto 
+
+    **Conhecimento Amadis(inteligência) [média] {inteligência-5)**
+     
+     Manuseio: rolagem+1
+     Observação: rolagem-1
+     Audição: rolagem-3
+     Espécie{biologia-1, veterinário-1}: rolagem
+    Tipo: rolagem-1
+    Nome:  rolagem-3
+    
+    **Cuidados Amadis(inteligência)** 
+    **alquimia(inteligência)** 
+    **refinar recursos(percepção)** 
+    **encontrar recursos(percepção)** 
+    **Projetar medalhão(inteligência)[difícil]{inteligência-5}** 
+    **construir medalhão(destreza)[média]{destreza-5}**
+    
+    **Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**
+    Capacidade para criar os alimentos especiais dos Amadis 
+    
+    **Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**a
+    **Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
