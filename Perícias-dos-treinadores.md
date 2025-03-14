@@ -26,5 +26,5 @@ Nome:  rolagem-3
 **Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**
 Capacidade para criar os alimentos especiais dos Amadis 
 
-**Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**a
+**Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**
 **Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
