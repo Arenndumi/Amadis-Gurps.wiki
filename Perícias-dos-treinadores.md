@@ -14,14 +14,14 @@ Observação: rolagem-1\
 Audição: rolagem-3\
 Espécie{biologia-1, veterinário-1}: rolagem\
 Tipo: rolagem-1\
-Nome:  rolagem-3\
+Nome:  rolagem-3
 
 **Cuidados Amadis(inteligência)**\
 **alquimia(inteligência)**\
 **refinar recursos(percepção)**\
 **encontrar recursos(percepção)**\
 **Projetar medalhão(inteligência)[difícil]{inteligência-5}**\
-**construir medalhão(destreza)[média]{destreza-5}**\
+**construir medalhão(destreza)[média]{destreza-5}**
 
 **Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**\
 Capacidade para criar os alimentos especiais dos Amadis
