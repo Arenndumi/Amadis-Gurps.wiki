@@ -27,4 +27,4 @@ Nome:  rolagem-3\
 Capacidade para criar os alimentos especiais dos Amadis\
 
 **Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**\
-**Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**\
+**Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
