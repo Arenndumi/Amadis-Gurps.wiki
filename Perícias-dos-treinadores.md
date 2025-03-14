@@ -1,13 +1,13 @@
 
-Pericia(habilidade base) [dificuldade] {padrão} 
-**Detectar Amadis(percepção)[média] {percepção-5, rastreamento-1, naturalista-5}**
-Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:
-Floresta, Selva ou Planícies: rolagem a cada 30 minutos
-Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos
-Pântano: rolagem -4 a cada 5 minutos 
-Urbano: rolagem -6 a cada minuto 
+Pericia(habilidade base) [dificuldade] {padrão} \
+**Detectar Amadis(percepção)[média] {percepção-5, rastreamento-1, naturalista-5}**\
+Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:\
+Floresta, Selva ou Planícies: rolagem a cada 30 minutos\
+Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos\
+Pântano: rolagem -4 a cada 5 minutos \
+Urbano: rolagem -6 a cada minuto \
 
-**Conhecimento Amadis(inteligência) [média] {inteligência-5)**
+**Conhecimento Amadis(inteligência) [média] {inteligência-5)**\
 
 Manuseio: rolagem+1
 Observação: rolagem-1
