@@ -4,17 +4,17 @@ Pericia(habilidade base) [dificuldade] {padrão} \
 Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:\
 Floresta, Selva ou Planícies: rolagem a cada 30 minutos\
 Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos\
-Pântano: rolagem -4 a cada 5 minutos \
-Urbano: rolagem -6 a cada minuto \
+Pântano: rolagem -4 a cada 5 minutos\
+Urbano: rolagem -6 a cada minuto\
 
 **Conhecimento Amadis(inteligência) [média] {inteligência-5)**\
 
-Manuseio: rolagem+1
-Observação: rolagem-1
-Audição: rolagem-3
-Espécie{biologia-1, veterinário-1}: rolagem
-Tipo: rolagem-1
-Nome:  rolagem-3
+Manuseio: rolagem+1\
+Observação: rolagem-1\
+Audição: rolagem-3\
+Espécie{biologia-1, veterinário-1}: rolagem\
+Tipo: rolagem-1\
+Nome:  rolagem-3\
 
 **Cuidados Amadis(inteligência)** 
 **alquimia(inteligência)** 
