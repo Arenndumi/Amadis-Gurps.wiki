@@ -1,13 +1,13 @@
 
-Pericia(habilidade base) [dificuldade] {padrão} \
-**Detectar Amadis(percepção)[média] {percepção-5, rastreamento-1, naturalista-5}**\
+Pericia(habilidade base)[dificuldade]{padrão} \
+**Detectar Amadis(percepção)[médio] {percepção-5, rastreamento-1, naturalista-5}**\
 Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:\
 Floresta, Selva ou Planícies: rolagem a cada 30 minutos\
 Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos\
 Pântano: rolagem -4 a cada 5 minutos\
 Urbano: rolagem -6 a cada minuto\
 
-**Conhecimento Amadis(inteligência) [média] {inteligência-5)**\
+**Conhecimento Amadis(inteligência)[médio] {inteligência-5)**\
 conhecimento relacionado aos Amadis, também permite identificar características de um Amadis
 Manuseio: rolagem+1\
 Observação: rolagem-1\
@@ -17,17 +17,17 @@ Tipo: rolagem-1\
 Nome:  rolagem-3
 
 **Cuidados Amadis(inteligência)[**\
-**alquimia(inteligência)**\
-**refinar recursos(percepção)**\
-**encontrar recursos(percepção)**\
+**alquimia Amadis(inteligência)**\
+**refinar recursos(inteligência)[médio]{inteligência-5, alquimia Amadis-3}**\
+**encontrar recursos(inteligência)[médio]{inteligência-5}**\
 **Projetar medalhão(inteligência)[difícil]{inteligência-5}**\
-**construir medalhão(destreza)[média]{destreza-5}**
+**construir medalhão(destreza)[médio]{destreza-5}**
 
-**Cozinheiro Amadis (inteligência)[média] {inteligência-5, cuidado de casa-5, cozinhar-1}**\
+**Cozinheiro Amadis (inteligência)[médio] {inteligência-5, cuidado de casa-5, cozinhar-1}**\
 Capacidade para criar os alimentos especiais dos Amadis
 
 **Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**\
 Capacidade para criar ataques e habilidades especiais que podem ser ensinadas aos Amadis
 
-**Treinador de habilidades e ataques(inteligência)[média]{inteligência-5, ensino-1}**
+**Treinador de habilidades e ataques(inteligência)[médio]{inteligência-5, ensino-1}**
 Capacidade de ensinar novos ataques ou habilidades, também pode melhorar já existentes
