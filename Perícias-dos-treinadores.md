@@ -9,7 +9,7 @@ Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente.
 Floresta, Selva ou Planícies: rolagem a cada 30 minutos\
 Ártico, Deserto, Montanha ou Praia: rolagem -2 a cada 15 minutos\
 Pântano: rolagem -4 a cada 5 minutos\
-Urbano: rolagem -6 a cada minuto\
+Urbano: rolagem -6 a cada minuto
 
 **Conhecimento Amadis(inteligência)[médio] {inteligência-5)**\
 conhecimento relacionado aos Amadis, também permite identificar características de um Amadis
