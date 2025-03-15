@@ -16,7 +16,7 @@ Espécie{biologia-1, veterinário-1}: rolagem\
 Tipo: rolagem-1\
 Nome:  rolagem-3
 
-**Cuidados Amadis(inteligência)**\
+**Cuidados Amadis(inteligência)[**\
 **alquimia(inteligência)**\
 **refinar recursos(percepção)**\
 **encontrar recursos(percepção)**\
