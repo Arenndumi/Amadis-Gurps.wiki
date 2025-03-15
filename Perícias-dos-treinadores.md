@@ -17,11 +17,11 @@ Tipo: rolagem-1\
 Nome:  rolagem-3
 
 **Cuidados Amadis(inteligência)[difícil]{inteligência-5}**\
-**alquimia Amadis(inteligência)[muito difícil]{nenhum}**\
-**refinar recursos(inteligência)[médio]{inteligência-5, alquimia Amadis-3}**\
-**encontrar recursos(inteligência)[médio]{inteligência-5}**\
-**Projetar medalhão(inteligência)[difícil]{inteligência-5}**\
-**construir medalhão(destreza)[médio]{destreza-5}**
+**Alquimia Amadis(inteligência)[muito difícil]{nenhum}**\
+**Refinar Recursos(inteligência)[médio]{inteligência-5, alquimia Amadis-3}**\
+**Encontrar Recursos(inteligência)[médio]{inteligência-5}**\
+**Projetar Medalhão(inteligência)[difícil]{inteligência-5}**\
+**Construir Medalhão(destreza)[médio]{destreza-5}**
 
 **Cozinheiro Amadis (inteligência)[médio] {inteligência-5, cuidado de casa-5, cozinhar-1}**\
 Capacidade para criar os alimentos especiais dos Amadis
