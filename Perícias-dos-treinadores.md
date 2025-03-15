@@ -1,5 +1,9 @@
 
-Pericia(habilidade base)[dificuldade]{padrão} \
+**Pericia(atributo base)[dificuldade]{padrão}\**
+atributo base: a pericia é calculada a partir do atributo base\
+dificuldade:
+padrão:
+
 **Detectar Amadis(percepção)[médio] {percepção-5, rastreamento-1, naturalista-5}**\
 Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:\
 Floresta, Selva ou Planícies: rolagem a cada 30 minutos\
@@ -29,5 +33,5 @@ Capacidade para criar os alimentos especiais dos Amadis
 **Criar habilidades e ataques(inteligência)[difícil]{inteligência-5, conhecimento Amadis-3}**\
 Capacidade para criar ataques e habilidades especiais que podem ser ensinadas aos Amadis
 
-**Treinador de habilidades e ataques(inteligência)[médio]{inteligência-5, ensino-1}**
+**Treinador de habilidades e ataques(inteligência)[médio]{inteligência-5, ensino-1}**\
 Capacidade de ensinar novos ataques ou habilidades, também pode melhorar já existentes
