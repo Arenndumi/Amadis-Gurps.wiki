@@ -1,8 +1,8 @@
 
 **Pericia(atributo base)[dificuldade]{padrão}\**
 atributo base: a pericia é calculada a partir do atributo base\
-dificuldade:
-padrão:
+dificuldade: refere ao esforço necessário para se apren­der ou aprimorar uma perícia. Quanto mais difícil a perícia, Maior a penalidade aplicada sobre o atributo base/
+padrão: é a rolagem que ocorre caso você não tenha pontos na pericia. Por exemplo alguém com 0 pontos em 'Detectar Amadis' pode rolar a pericia com percepção-5, rastreamento-1 ou naturalista-5
 
 **Detectar Amadis(percepção)[médio] {percepção-5, rastreamento-1, naturalista-5}**\
 Capacidade de localizar e seguir Amadis através de pistas deixadas no ambiente. A dificuldade e frequência depende do terreno:\
