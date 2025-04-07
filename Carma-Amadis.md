@@ -1,3 +1,4 @@
+* usar Amadis para atacar um não-Amadis somente em autoproteçao ou para sobrevivência
 * Usar um Amadis por vez durante uma batalha com um Amadis selvagem 
 * Não atacar um Amadis rendido ou caído
 * Apenas interferir numa batalha se houver risco para os envolvidos ou terceiros
@@ -12,3 +13,8 @@
 * Algumas ações podem dar carma positivo que funciona de forma inversa ao carma negativo.
 * Carma positivo e carma negativo anulam um ao outro
 * Conforme os pontos de carma acumulam eles podem ser vistos por treinadores Amadis, depois por não treinadores e por fim por todos os animais
+* Carma Amadis pode afetar não treinadores 
+* Carma Amadis fornece um bonus de sorte para todas as rolagens pelo seguinte cálculo `(carma positivo - carma negativo)/10`
+
+
+**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]] '**
