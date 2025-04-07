@@ -17,4 +17,4 @@
 * Carma Amadis fornece um bonus de sorte para todas as rolagens pelo seguinte cálculo `(carma positivo - carma negativo)/10`
 
 
-**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]] '**
+**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]]'**
