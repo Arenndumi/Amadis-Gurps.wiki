@@ -9,14 +9,14 @@ A força do vínculo não só reflete na dificuldade do vínculo ser rompido no 
 ## Força do vínculo e chance de pareamento
  
 Por qualidade do medalhão e especificações:
-- falso: rolagem -2
-- falho: rolagen -1
-- normal: rolagem
-- forte: rolagem +1
-- muito forte: rolagem+2
-- especie: rolagem+2
-- tipo: rolagem+1 cada tipo 
-- Amizade rolagem + `nível de apego: (apego - raiva)/10` 
+- falso: -2
+- falho: -1
+- normal: 0
+- forte: +1
+- muito forte: +2
+- especie: +2
+- tipo: +1 cada tipo 
+- Amizade + `nível de apego: (apego - raiva)/10` 
 
 ### Combate
 cria um vínculo forçado com o Amadis após derrotá-lo em combate, é necessário cuidar do Amadis derrotado pois se o mesmo morrer o medalhão é destruído, caso o Amadis sobreviva sem cuidado o vínculo é enfraquecido. 
