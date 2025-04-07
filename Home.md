@@ -16,4 +16,4 @@ Especificações do RPG
  
 Essa wiki contem as regras para jogar Amadis no GURPS.  
 
-**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]] '**
+**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]]'**
