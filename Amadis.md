@@ -18,4 +18,4 @@ Características:
 * Estágio intermediário é tão inteligente quanto macacos
 * Estágio final é tão inteligente quanto uma criança de 6 anos
 
-**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]] '**
+**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]]'**
