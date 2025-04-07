@@ -14,4 +14,4 @@ R: provavelmente sim, talvez seja necessário alguma adaptação e talvez o cust
 ### Mecânica:
 Cada ponto de personagem requer 5 horas de treinamento continuo e um teste da pericia do Treinador e IQ do amadis, a margem de sucesso de um pode ser adicionado como bônus para o outro
 
-**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]] '**
+**As mecânicas do GURPS pertencem a '[[Steve Jackson Games|https://www.sjgames.com/]]' e a parte criativa esta sob a licença '[[Creative Commons Atribuição-NãoComercial-CompartilhaIgual|https://github.com/Arenndumi/Amadis-Gurps/blob/main/LICENSE-PT]]'**
